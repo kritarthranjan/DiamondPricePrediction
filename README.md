@@ -85,7 +85,7 @@ DiamondPricePrediction/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Kritarth123-prince/DiamondPricePrediction.git
+git clone https://github.com/kritarthranjan/DiamondPricePrediction.git
 cd DiamondPricePrediction
 ```
 
@@ -615,7 +615,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Author
 
 **Kritarth Ranjan**
-- **GitHub**: [@Kritarth123-prince](https://github.com/Kritarth123-prince)
+- **GitHub**: [@kritarthranjan](https://github.com/kritarthranjan)
 - **Email**: kritarthranjan5053@gmail.com
 
 ## Acknowledgments
@@ -630,20 +630,20 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 If you encounter any issues or have questions:
 
-1. **Check** the [Issues](https://github.com/Kritarth123-prince/DiamondPricePrediction/issues) page
+1. **Check** the [Issues](https://github.com/kritarthranjan/DiamondPricePrediction/issues) page
 2. **Create** a new issue with detailed description
 3. **Contact** me directly via email
 
 ## Project Stats
 
-![GitHub Stars](https://img.shields.io/github/stars/Kritarth123-prince/DiamondPricePrediction?style=social)
-![GitHub Forks](https://img.shields.io/github/forks/Kritarth123-prince/DiamondPricePrediction?style=social)
-![GitHub Issues](https://img.shields.io/github/issues/Kritarth123-prince/DiamondPricePrediction)
-![GitHub Last Commit](https://img.shields.io/github/last-commit/Kritarth123-prince/DiamondPricePrediction)
+![GitHub Stars](https://img.shields.io/github/stars/kritarthranjan/DiamondPricePrediction?style=social)
+![GitHub Forks](https://img.shields.io/github/forks/kritarthranjan/DiamondPricePrediction?style=social)
+![GitHub Issues](https://img.shields.io/github/issues/kritarthranjan/DiamondPricePrediction)
+![GitHub Last Commit](https://img.shields.io/github/last-commit/kritarthranjan/DiamondPricePrediction)
 
 **Ready to predict diamond prices like a pro! 💎✨**
 
 
 Developed by
-<mark> **Developer [Kritarth](https://github.com/Kritarth123-prince) & [Manish](https://github.com/Manish-Nailwal)** </mark> 
+<mark> **Developer [Kritarth](https://github.com/kritarthranjan) & [Manish](https://github.com/Manish-Nailwal)** </mark> 
 ### Project of Machine Learning OOPs
